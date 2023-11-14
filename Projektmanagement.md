@@ -1,5 +1,5 @@
 # Kanban Board
-[Kanban Board](https://github.com/jankr02/itschulprojekt2/assets/122968348/3f841339-c069-4e3b-b90b-aecf3c9ca2ae)
+[Kanban Board](https://messeschulprojekt.atlassian.net/jira/software/projects/MES/boards/1)
 
 # Teammeeting Protokolle 
 ## Teammeeting 12.11.2023 
