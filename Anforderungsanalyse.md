@@ -2,8 +2,6 @@
 [Placeholder]
 
 # Beschreibung der Teilprojekte
-[Placeholder]
-
 ## Teilprojekt SAE: Datenerfassung Neukunden 
 ### Zielsetzung und Anforderungen 
 [Placeholder]
