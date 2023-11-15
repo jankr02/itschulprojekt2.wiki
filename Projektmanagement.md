@@ -21,13 +21,10 @@
 ## Teammeeting 15.11.2023 
 * Diskussion: Offene Fragen klären, Backlog-Refinement
 * Ergebnis:
-> | Frage | Antwort|
-
 > | Frage | Antwort |
 > | ----------- | ----------- |
 > | Was passiert nach der Registrierung? | Keine separaten Gutscheine notwendig |
 > | Wie sehen die Kundenkarten aus? Was können wir darunter verstehen? | Kundenkarte ist Datensatz |
-
 > | Was sind das für Produktgruppen / Datensatz der Firma? | Selbstständig entscheiden |
 > | Wie werden die Daten lokal gespeichert? Über ein File z.B.? | Lokale Datenbank (oder json-Datei) |
 > | Gehören die 4 Kundenlaptops zu den 16 firmeneigenen Laptops dazu oder ist es 16+4, also 20 Laptops? | Ja, 20 insgesamt |
