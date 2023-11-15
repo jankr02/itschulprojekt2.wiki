@@ -17,7 +17,6 @@
 > * Können wir die Dokumentation im selben Strukturaufbau auch über GitHub Wiki abgeben?
 * Aufgaben: [#MES-4, #MES-6, #MES-2, #MES-5]
 * Weitere Schritte: Besprechen offener Punkte mit Herr Serhan (15.11.2023)
-* Verantwortung: Gesamt
 
 ## Teammeeting 15.11.2023 
 * Diskussion: Offene Fragen klären, Backlog-Refinement
@@ -26,23 +25,17 @@
 
 > | Frage | Antwort |
 > | ----------- | ----------- |
-> | Was passiert nach der Registrierung? | Zeile 1, Zelle 2 |
-> | Frage | Antwort |
-> | Frage | Antwort |
-> | Frage | Antwort |
-> | Frage | Antwort |
+> | Was passiert nach der Registrierung? | Keine separaten Gutscheine notwendig |
+> | Wie sehen die Kundenkarten aus? Was können wir darunter verstehen? | Kundenkarte ist Datensatz |
 
-> | Was passiert nach der Registrierung? (Auflistung oder Anzeigen von Gutscheinen …) | keine separaten Gutscheine notwendig |
-> * Wie sehen die Kundenkarten aus? Was können wir darunter verstehen? -> Kundenkarte ist Datensatz
-> * Was sind das für Produktgruppen / Datensatz der Firma? -> selbstständig entscheiden
-> * Wie werden die Daten lokal gespeichert? Über ein File z.B.? -> lokale Datenbank (oder json-Datei)
-> * Gehören die 4 Kundenlaptops zu den 16 firmeneigenen Laptops dazu oder ist es 16+4, also 20 Laptops? -> 
-> * Sind alle Punkte bei der Umsetzung auch umzusetzen im ITS Teil oder hat man es vergessen rauszumachen?
-> * Was ist mit Komponenten im Punkt 4.2.3 gemeint?
-> * Können wir die Dokumentation im selben Strukturaufbau auch über GitHub Wiki abgeben?
-* Aufgaben: [#MES-4, #MES-6, #MES-2, #MES-5]
-* Weitere Schritte: 
-* Verantwortung: 
+> | Was sind das für Produktgruppen / Datensatz der Firma? | Selbstständig entscheiden |
+> | Wie werden die Daten lokal gespeichert? Über ein File z.B.? | Lokale Datenbank (oder json-Datei) |
+> | Gehören die 4 Kundenlaptops zu den 16 firmeneigenen Laptops dazu oder ist es 16+4, also 20 Laptops? | Ja, 20 insgesamt |
+> | Sind alle Punkte bei der Umsetzung auch umzusetzen im ITS Teil oder hat man es vergessen rauszumachen? | Ja, alle Punkte dokumentieren |
+> | Was ist mit Komponenten im Punkt 4.2.3 gemeint? | Fertige Teillösungen |
+> | Können wir die Dokumentation im selben Strukturaufbau auch über GitHub Wiki abgeben? | Ja, aber als Datei sichern bei Abgabe |
+* Aufgaben: Issues erstellen
+* Weitere Schritte: s.o.
 
 # Pull Requests 
 [Placeholder] 
