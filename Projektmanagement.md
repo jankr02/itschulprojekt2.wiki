@@ -4,7 +4,7 @@
 # Teammeeting Protokolle 
 ## Teammeeting 12.11.2023 
 * Diskussion: Aufbau Kanban-Board, Zielsetzung des Projektes, Software-Architektur
-* Ergebnis: Issues erstellen, Übereinkunft, offene Punkte/ Fragen formuliert:
+* Ergebnis: Issues erstellen, Übereinkunft, Software-Architektur offene Punkte/ Fragen formuliert:
 > * Was passiert nach der Registrierung? (Auflistung oder Anzeigen von Gutscheinen …)
 > * Wie sehen die Kundenkarten aus? Was können wir darunter verstehen?
 > * Was sind das für Produktgruppen?
