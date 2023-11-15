@@ -32,7 +32,7 @@
 > | Was ist mit Komponenten im Punkt 4.2.3 gemeint? | Fertige Teillösungen |
 > | Können wir die Dokumentation im selben Strukturaufbau auch über GitHub Wiki abgeben? | Ja, aber als Datei sichern bei Abgabe |
 * Aufgaben: Issues erstellen
-* Weitere Schritte: s.o.
+* Weitere Schritte: 
 
 # Pull Requests 
 [Placeholder] 
