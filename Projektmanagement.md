@@ -34,6 +34,9 @@
 * Aufgaben: Issues erstellen
 * Weitere Schritte: 
 
+## Teammeeting 22.11.2023
+- Security der Rest API in Betracht ziehen
+
 # Pull Requests 
 [Placeholder] 
 
