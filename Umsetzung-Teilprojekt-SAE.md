@@ -3,7 +3,7 @@
 
 # Aufbau und Funktionsweise 
 ## Architektur 
-[Placeholder]
+![image](https://github.com/jankr02/itschulprojekt2/assets/122968334/b3adf475-5106-49a0-97ce-d317a910756e)
 ## Use Case und UML-Diagramme 
 [Placeholder]
 ## Voraussetzungen: Bibliotheken und Komponenten 
