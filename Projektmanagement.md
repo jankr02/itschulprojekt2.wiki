@@ -3,6 +3,9 @@
 # Kanban Board
 [Kanban Board](https://messeschulprojekt.atlassian.net/jira/software/projects/MES/boards/1)
 
+# Epic Struktur 
+![Epic Diagram](https://github.com/jankr02/itschulprojekt2/assets/122968348/c18666ef-2e8a-4e92-a6fe-9d022fdb8416)
+
 # Teammeeting Protokolle 
 ## Teammeeting 12.11.2023 
 * Diskussion: Aufbau Kanban-Board, Zielsetzung des Projektes, Software-Architektur
