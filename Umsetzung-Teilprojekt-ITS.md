@@ -1,8 +1,15 @@
 # Netzwerkinfrastruktur am Standort 
-[Placeholder]
+Auf dem Messegelände ist für die Firma neben einem Standplatz auch eine WLAN-Anbindung an das Messenetzwerk gegeben. Aus Sicherheitsgründen möchte die Firma allerdings nicht das öffentlich verfügbare WLAN nutzen, muss aber dennoch die neu erfassten Kundendaten an die Firmenzentrale übermitteln. Der Messeveranstalter bietet deshalb einen Router an, der eine Verbindung ins Internet gewährleistet.
 
 ## Netzwerkaufbau 
-Um auf dem Messeauftritt ein eigenes WLAN-Netzwerk zu nutzen, verwenden wir einen Router, welcher vom Messeveranstalter bereitgestellt wird. Der firmeneigene Router, welcher direkt an den Router des Veranstalters angeschlossen ist, verfügt über zwei Ports, über die wir zwei separate Subnetze konfigurieren können. Dadurch ist es möglich, die Geräte der Mitarbeiter von den Kunden-Laptops zu trennen. Die Geräte der Mitarbeiter können sich durch durch einen Access Point mit dem WLAN des Subnetzes verbinden. Die Kunden-Laptops sind per LAN-Kabel verbunden.
+Um auf dem Messeauftritt ein eigenes WLAN-Netzwerk zu nutzen, bringen wir folgende Komponenten mit:
+* 1x Router
+* 1x Switch
+* 1x Access-Point
+* 4x Kundenlaptops
+* 16x Geräte der Mitarbeiter (z.B. Laptops)
+Der firmeneigene Router, welcher direkt an den Router des Veranstalters angeschlossen ist, verfügt über zwei Ethernet-Ports, über die wir zwei separate Subnetze konfigurieren können. Dadurch ist es möglich, die Geräte der Mitarbeiter von den Kunden-Laptops zu trennen. An dem Port, der das Kunden-Subnetz aufspannt, ist ein Switch angeschlossen. Mit ihm sind die 4 Laptops über Copper-Crossover Kabel verbunden, welche davor eine IP-Adresse aus dem Subnetz statisch zugewiesen bekommen haben.
+An dem Port, der das Mitarbeiter-Subnetz aufspannt, ist ein Access-Point angeschlosse. Die Geräte der Mitarbeiter können sich durch diesen mit dem WLAN des Subnetzes verbinden.
 ## Anbindung an das Messenetzwerk 
 Die Anbindung an das Messenetzwerk stellt die physische Verbindung des firmeneigenen Routers mit dem Netzwerk des Veranstalters dar. Diese Verbindung stellt sicher, dass unsere Geräte zuverlässig auf das Internet zugreifen können, ohne auf das öffentliche WLAN angewiesen zu sein.
 ## Netzwerkeinrichtung und IP-Zuweisung 
@@ -28,6 +35,8 @@ Der Access Point erstellt ein WLAN mit folgenden Details:
     Passphrase: PasswortFirma123
     Verschlüsselungstyp: AES
 
+Eine SSID
+Als Authentifizierung haben wir den Standard WPA2-PSK (Wi-Fi Protected Access 2 – Pre-Shared-Key oder WPA2-Personal) gewählt. Dieser gewährleistet eine sichere Verbindung und ist für Privathaushalte und kleine Büros oder z.B. Messestände konzipiert, wo eine sichere Datenübertragung auch ohne Unternehmensauthentifizierungsserver gegeben sein soll. Verschlüsselt werden kann das Netzwerk, indem unser Unternehmen eine "Passphrase" mit einer Länge von acht bis 63 Zeichen bereitstellt, die der Benutzer auf seinem Gerät ebenfalls angibt.
 ## Zugang und Sicherheit 
 [Placeholder]
 ## Anbindung von Clients
