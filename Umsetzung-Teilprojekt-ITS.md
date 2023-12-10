@@ -31,12 +31,12 @@ Der Router übernimmt die Routing-Funktion zwischen den beiden Subnetzen, um die
 # WLAN
 Der Access Point erstellt ein WLAN mit folgenden Details:
 
-    SSID: Firmenname
-    Frequenz: 2,4 GHz
-    Kanal: 6
-    Authentifizierung: WPA2-PSK
-    Passphrase: PasswortFirma123
-    Verschlüsselungstyp: AES
+* SSID: Firmenname
+* Frequenz: 2,4 GHz
+* Kanal: 6
+* Authentifizierung: WPA2-PSK
+* Passphrase: PasswortFirma123
+* Verschlüsselungstyp: AES
 
 Eine SSID (Service Set Identifier) wird als Kennzeichnung eines drahtlosen Netzwerkes verwendet. Sie ist der Name, der einem WLAN-Netzwerk bei der Konfiguration eines WLAN-Routers oder eines Access-Points zugewiesen wird.
 Die Frequenz von 2,4 GHz ist ideal für unsere Geräte, da die Endgeräte der Firma kompatibel mit ihr sind und sie sich durch eine gute Reichweite auszeichnet.
