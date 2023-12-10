@@ -8,6 +8,7 @@ Um auf dem Messeauftritt ein eigenes WLAN-Netzwerk zu nutzen, bringen wir folgen
 * 1x Access-Point
 * 4x Kundenlaptops
 * 16x Geräte der Mitarbeiter (z.B. Laptops)
+<br />
 Der firmeneigene Router, welcher direkt an den Router des Veranstalters angeschlossen ist, verfügt über zwei Ethernet-Ports, über die wir zwei separate Subnetze konfigurieren können. Dadurch ist es möglich, die Geräte der Mitarbeiter von den Kunden-Laptops zu trennen. An dem Port, der das Kunden-Subnetz aufspannt, ist ein Switch angeschlossen. Mit ihm sind die 4 Laptops über Copper-Crossover Kabel verbunden, welche davor eine IP-Adresse aus dem Subnetz statisch zugewiesen bekommen haben.
 An dem Port, der das Mitarbeiter-Subnetz aufspannt, ist ein Access-Point angeschlosse. Die Geräte der Mitarbeiter können sich durch diesen mit dem WLAN des Subnetzes verbinden.
 
