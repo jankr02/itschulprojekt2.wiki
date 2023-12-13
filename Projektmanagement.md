@@ -42,6 +42,20 @@
 ## Teammeeting 22.11.2023
 - Security der Rest API in Betracht ziehen
 
+## Teammeeting 29.11.2023
+
+## Teammeeting 06.12.2023
+
+## Teammeeting 13.12.2023
+- UI Admin Panel Tabelle hinzufügen (Jan)
+> - alle Kunden darin anzeigen
+> - bei Klick auf Kunden Fenster mit mehr Informationen
+- Fragen Routing, DHCP vs. statisch und WLAN Controller klären -> DHCP Pool überprüfen auf Subnetz Mitarbeiter über CLI in Router, falls IP-Adress-Vergabe aus Pool nicht möglich, Server hinzufügen in eines der beiden Subnets und über Command von Herr Serhan Austausch von DHCP über Subnetz-Grenzen erlauben, ansonsten statische Vergabe
+- zusätzliche Issues zugeordnet (Jan +1, Emilie +1, Matthias +1)
+
+Bugfixing für Puffer-Zeitraum:
+- Window für Kamera
+
 # Pull Requests 
 [Placeholder] 
 
