@@ -26,6 +26,30 @@ Die Anbindung an das Messenetzwerk stellt die physische Verbindung des firmeneig
 * Gateway: 192.168.4.193
 * Über eine Kupferkabel-Verbindung wird ein unternehmenseigener Access Point mit dem Router verbunden. Der Access Point spannt ein WLAN auf, um einen flexiblen drahtlosen Zugang für die 16 firmeneigenen Geräte zu ermöglichen. Eine Verbindung über WLAN ist sinnvoll für eine Messe-Umgebung, da die Mitarbeiter so flexibler sind. Sie können z.B. den Kunden an ihren Geräten etwas zeigen, ohne auf die Reichweite eines LAN-Kabels achten zu müssen.
 
+Die IP-Adressen werden im jeweiligen Subnetz automatisch vergeben, was die Effizienz steigert. Es können ohne großen zusätzlichen Aufwand neue Geräte an das jeweilige Netzwerk angeschlossen werden. Das erfolgt durch Festlegen eines DHCP-Pools auf dem jeweiligen Interface des Routers:
+
+1. Pool (Kunden-Pool)
+* Netzwerk: 192.168.4.128 255.255.255.192
+
+2. Pool (Mitarbeiter-Pool)
+* Netzwerk: 192.168.4.192 255.255.255.192
+
+In Cisco Packet Tracer wurden im Beispiel des Mitarbeiter-Netzes, die folgenden Befehle zur Konfiguration verwendet:
+`
+Router>enable
+Router#configure terminal
+Router(config)# interface FastEthernet 1/0
+Router(config-if)# ip address 192.168.4.193 255.255.255.192
+Router(config-if)# no shutdown
+Router(config-if)# ip dhcp pool Mitarbeiter-Pool
+Router(dhcp-config)# network 192.168.4.192 255.255.255.192
+Router(dhcp-config)# exit
+Router(config)# end
+Router#
+write memory
+`
+
+
 ## Routing 
 Der Router übernimmt die Routing-Funktion zwischen den beiden Subnetzen, um die Kommunikation zwischen Kunden-Laptops und firmeneigenen Geräten sicherzustellen. Ebenso sind alle Geräte durch den Router der Firma und dem Router der Messe mit dem Internet verbunden, sodass z.B. die neu erhobenen Kundendaten jederzeit zur Zentrale geschickt werden könnten.
 
