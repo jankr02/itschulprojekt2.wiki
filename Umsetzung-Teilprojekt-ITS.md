@@ -35,19 +35,19 @@ Die IP-Adressen werden im jeweiligen Subnetz automatisch vergeben, was die Effiz
 * Netzwerk: 192.168.4.192 255.255.255.192
 
 In Cisco Packet Tracer wurden im Beispiel des Mitarbeiter-Netzes, die folgenden Befehle zur Konfiguration verwendet:
-`
-Router>enable
-Router#configure terminal
-Router(config)# interface FastEthernet 1/0
-Router(config-if)# ip address 192.168.4.193 255.255.255.192
-Router(config-if)# no shutdown
-Router(config-if)# ip dhcp pool Mitarbeiter-Pool
-Router(dhcp-config)# network 192.168.4.192 255.255.255.192
-Router(dhcp-config)# exit
-Router(config)# end
-Router#
-write memory
-`
+
+`Router>enable`
+`Router#configure terminal`
+`Router(config)# interface FastEthernet 1/0`
+`Router(config-if)# ip address 192.168.4.193 255.255.255.192`
+`Router(config-if)# no shutdown`
+`Router(config-if)# ip dhcp pool Mitarbeiter-Pool`
+`Router(dhcp-config)# network 192.168.4.192 255.255.255.192`
+`Router(dhcp-config)# exit`
+`Router(config)# end`
+`Router#`
+`write memory`
+
 
 
 ## Routing 
