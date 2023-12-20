@@ -53,6 +53,13 @@
 - Fragen Routing, DHCP vs. statisch und WLAN Controller klären -> DHCP Pool überprüfen auf Subnetz Mitarbeiter über CLI in Router, falls IP-Adress-Vergabe aus Pool nicht möglich, Server hinzufügen in eines der beiden Subnets und über Command von Herr Serhan Austausch von DHCP über Subnetz-Grenzen erlauben, ansonsten statische Vergabe
 - zusätzliche Issues zugeordnet (Jan +1, Emilie +1, Matthias +1)
 
+## Teammeeting 20.12.2023
+- Fragen
+> - Befehl DHCP Pools von Subnets verbinden auf Router
+> - Welche DB wird im Admin Panel dargestellt? Ist Spiegelung oder nur Backup? -> lokale DB darstellen, lokale wird auf remote gespiegelt und dient in Anwendung als Backup
+> - Funktion zum Editieren benötigt? -> nein
+
+
 Bugfixing für Puffer-Zeitraum:
 - Window für Kamera
 
