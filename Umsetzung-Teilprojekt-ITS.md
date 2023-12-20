@@ -85,3 +85,23 @@ Die Endgeräte werden bereits vor der Messe durch manuelle Konfiguration vorbere
 
 # Inbetriebnahme
 Der Messeveranstalter verkabelt den Router. Der firmeneigene Router wird mit dem des Veranstalters verbunden. An den Port, der das Subnetz der Kunden aufspannt, wird der Switch angeschlossen, womit die vier Laptops für die Kunden nun verbunden werden. Der Access-Point wird an den Port des Routers angeschlossen, der für das Subnetz der Mitarbeiter geplant ist. Dieser spannt ein WLAN auf, das vor dem Messetermin bereits eingestellt wurde und von den 16 firmeneigenen Geräten direkt verwendet werden kann.
+
+
+```
+Pool Mitarbeiter-Pool :
+ Utilization mark (high/low)    : 100 / 0
+ Subnet size (first/next)       : 0 / 0 
+ Total addresses                : 62
+ Leased addresses               : 15
+ Excluded addresses             : 0
+ Pending event                  : none
+```
+
+```Pool Kunden-Pool :
+ Utilization mark (high/low)    : 100 / 0
+ Subnet size (first/next)       : 0 / 0 
+ Total addresses                : 62
+ Leased addresses               : 4
+ Excluded addresses             : 0
+ Pending event                  : none
+```
