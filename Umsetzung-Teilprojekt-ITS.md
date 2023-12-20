@@ -50,6 +50,8 @@ In Cisco Packet Tracer wurden im Beispiel des Mitarbeiter-Netzes, die folgenden 
 
 > Router(dhcp-config)# network 192.168.4.192 255.255.255.192
 
+> Router(dhcp-config)# default-router 192.168.4.192
+
 > Router(dhcp-config)# exit
 
 > Router(config)# end
@@ -58,6 +60,31 @@ In Cisco Packet Tracer wurden im Beispiel des Mitarbeiter-Netzes, die folgenden 
 
 > write memory
 
+
+
+```
+Pool Mitarbeiter-Pool :
+ Utilization mark (high/low)    : 100 / 0
+ Subnet size (first/next)       : 0 / 0 
+ Total addresses                : 62
+ Leased addresses               : 15
+ Excluded addresses             : 0
+ Pending event                  : none
+Total
+ 192.168.4.193        192.168.4.193    - 192.168.4.254     15   / 0     / 62
+```
+
+```
+Pool Kunden-Pool :
+ Utilization mark (high/low)    : 100 / 0
+ Subnet size (first/next)       : 0 / 0 
+ Total addresses                : 62
+ Leased addresses               : 4
+ Excluded addresses             : 0
+ Pending event                  : none
+Total
+ 192.168.4.129        192.168.4.129    - 192.168.4.190     4    / 0     / 62
+```
 
 
 ## Routing 
@@ -85,24 +112,3 @@ Die Endgeräte werden bereits vor der Messe durch manuelle Konfiguration vorbere
 
 # Inbetriebnahme
 Der Messeveranstalter verkabelt den Router. Der firmeneigene Router wird mit dem des Veranstalters verbunden. An den Port, der das Subnetz der Kunden aufspannt, wird der Switch angeschlossen, womit die vier Laptops für die Kunden nun verbunden werden. Der Access-Point wird an den Port des Routers angeschlossen, der für das Subnetz der Mitarbeiter geplant ist. Dieser spannt ein WLAN auf, das vor dem Messetermin bereits eingestellt wurde und von den 16 firmeneigenen Geräten direkt verwendet werden kann.
-
-
-```
-Pool Mitarbeiter-Pool :
- Utilization mark (high/low)    : 100 / 0
- Subnet size (first/next)       : 0 / 0 
- Total addresses                : 62
- Leased addresses               : 15
- Excluded addresses             : 0
- Pending event                  : none
-```
-
-```
-Pool Kunden-Pool :
- Utilization mark (high/low)    : 100 / 0
- Subnet size (first/next)       : 0 / 0 
- Total addresses                : 62
- Leased addresses               : 4
- Excluded addresses             : 0
- Pending event                  : none
-```
