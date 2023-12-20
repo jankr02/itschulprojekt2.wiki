@@ -49,6 +49,7 @@ Router(dhcp-config)# exit
 Router(config)# end
 write memory
 ```
+```
 Pool Mitarbeiter-Pool :
  Utilization mark (high/low)    : 100 / 0
  Subnet size (first/next)       : 0 / 0 
