@@ -97,7 +97,8 @@ Pool Mitarbeiter-Pool :
  Pending event                  : none
 ```
 
-```Pool Kunden-Pool :
+```
+Pool Kunden-Pool :
  Utilization mark (high/low)    : 100 / 0
  Subnet size (first/next)       : 0 / 0 
  Total addresses                : 62
