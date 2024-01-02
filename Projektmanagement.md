@@ -81,9 +81,11 @@
 * Weitere Schritte: -
 
 ## Teammeeting 20.12.2023
-* Diskussion: Fragen zur Klärung notiert:
-> - Welche DB wird im Admin Panel dargestellt? Ist Spiegelung oder nur Backup? -> lokale DB darstellen, lokale wird auf remote gespiegelt und dient in Anwendung als Backup
-> - Funktion zum Editieren benötigt? -> nein
+* Diskussion: 
+> | Frage | Antwort |
+> | ----------- | ----------- |
+> | Welche DB wird im Admin Panel dargestellt? Ist Spiegelung oder nur Backup? | lokale DB darstellen, lokale wird auf remote gespiegelt und dient in Anwendung als Backup |
+> | Funktion zum Editieren benötigt? | nein
 * Ergebnis: Abgenommen durch Teammitglieder und Herr Serhan, Fragen beantwortet
 * Aufgaben: Merge Requests erstellen (ITS-Teil, HTTP CLient), Backend-Anbindung 
 * Weitere Schritte: Teammeeting über Ferienzeit
