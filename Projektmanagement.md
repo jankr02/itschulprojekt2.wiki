@@ -37,31 +37,59 @@
 > | Was ist mit Komponenten im Punkt 4.2.3 gemeint? | Fertige Teillösungen |
 > | Können wir die Dokumentation im selben Strukturaufbau auch über GitHub Wiki abgeben? | Ja, aber als Datei sichern bei Abgabe |
 * Aufgaben: Issues erstellen
-* Weitere Schritte: 
+* Weitere Schritte: -
 
 ## Teammeeting 22.11.2023
-- Security der Rest API in Betracht ziehen
+* Diskussion: Security der Rest API, lokales Speichern und push zu remote DB
+* Ergebnis: 2 DB (remote und lokal), wobei lokale DB auf Befehl gespiegelt werden kann in remote DB
+* Aufgaben: Issues weiter bearbeiten
+* Weitere Schritte: -
 
 ## Teammeeting 29.11.2023
+* Diskussion:
+> - Fortschritte bei Issues
+> - WLAN (Access Points, WLAN Controller, DHCP Pool für Kunden-Subnet)
+> - Kamera und UI-Vorschlag
+* Ergebnis:
+> - Abschluss Packet Tracer mit einem Access Point, keinem WLAN Controller und zwei DHCP Pools, die zentral über den ROuter verwaltet werden
+> - Funktion zum Bild aufnehmen verständlich und funktionsfähig
+> - UI abgenommen von allen Teammitgliedern
+> - Requirements für Admin Panel notiert
+* Aufgaben:
+> - Admin Panel erstellen
+> - Routing zwischen Fenstern
+> - Issues zugewiesen (Authentifizierung, DB duplizieren für lokale DB)
+> - Dokumentation ITS
+* Weitere Schritte: -
 
 ## Teammeeting 06.12.2023
+* Diskussion:
+> - Fortschritte
+> - Abnahme Netzwerkarchitektur und Grundidee von Datensicherung durch Herr Serhan
+* Ergebnis: Bei Konzepten bleiben
+* Aufgaben: Issues weiter bearbeiten
+* Weitere Schritte: -
 
 ## Teammeeting 13.12.2023
-- UI Admin Panel Tabelle hinzufügen (Jan)
-> - alle Kunden darin anzeigen
-> - bei Klick auf Kunden Fenster mit mehr Informationen
-- Fragen Routing, DHCP vs. statisch und WLAN Controller klären -> DHCP Pool überprüfen auf Subnetz Mitarbeiter über CLI in Router, falls IP-Adress-Vergabe aus Pool nicht möglich, Server hinzufügen in eines der beiden Subnets und über Command von Herr Serhan Austausch von DHCP über Subnetz-Grenzen erlauben, ansonsten statische Vergabe
-- zusätzliche Issues zugeordnet (Jan +1, Emilie +1, Matthias +1)
+* Diskussion:
+- Restliche Fragen Routing, DHCP vs. statisch und WLAN Controller, sowie Speicherkonzept klären
+- Vorstellen UI
+* Ergebnis:
+- zusätzliche Issues zugeordnet:
+> - UI Admin Panel Tabelle hinzufügen (alle Kunden darin anzeigen, bei Klick auf Kunden Fenster mit mehr Informationen)
+* Aufgaben: Fertigstellen ITS-Teil, Issues weiter bearbeiten
+* Weitere Schritte: -
 
 ## Teammeeting 20.12.2023
-- Fragen
-> - Befehl DHCP Pools von Subnets verbinden auf Router
+* Diskussion: Fragen zur Klärung notiert:
 > - Welche DB wird im Admin Panel dargestellt? Ist Spiegelung oder nur Backup? -> lokale DB darstellen, lokale wird auf remote gespiegelt und dient in Anwendung als Backup
 > - Funktion zum Editieren benötigt? -> nein
-
+* Ergebnis: Abgenommen durch Teammitglieder und Herr Serhan, Fragen beantwortet
+* Aufgaben: Merge Requests erstellen (ITS-Teil, HTTP CLient), Backend-Anbindung 
+* Weitere Schritte: Teammeeting über Ferienzeit
 
 Bugfixing für Puffer-Zeitraum:
-- Window für Kamera
+- Separates Fenster zum Aufnehmen von Bild
 
 # Pull Requests 
 [Placeholder] 
