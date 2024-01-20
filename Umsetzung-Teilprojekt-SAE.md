@@ -1,6 +1,6 @@
 # Datenbank
-In der Datenbank werden in einer Tabelle die Kunden gespeichert. Da mehrere Kunden dem gleichen Unternehmen angehören können, werden die Daten der Unternehmen in einer separaten Tabelle gespeichert. Die Produktgruppen werden in einer weiteren Tabelle gespeichert, da sowohl ein Kunde mehrere Produktgruppen auswählen kann als auch eine Produktgruppe von mehreren Kunden ausgewählt werden kann. Um zusätzliche Informationen zu den Bildern speichern zu können, werden sie ebenfalls in einer eigenen Tabelle gespeichert.  
-Zusätzlich gibt es eine Tabelle, in der die User gespeichert sind, die Zugriff auf die abgesicherten Methoden haben.
+In der Datenbank werden in einer Tabelle die Kunden gespeichert. Da mehrere Kunden dem gleichen Unternehmen angehören können, werden die Daten der Unternehmen in einer separaten Tabelle hinterlegt. Die Produktgruppen werden in einer weiteren Tabelle aufgenommen, da sowohl ein Kunde mehrere Produktgruppen auswählen kann als auch eine Produktgruppe von mehreren Kunden selektiert werden kann. Um zusätzliche Informationen zu den Bildern festhalten zu können, werden sie ebenfalls in einer eigenen Tabelle gespeichert.  
+Darüber hinaus gibt es eine Tabelle, in der die User gespeichert sind, die Zugriff auf die abgesicherten Methoden haben.
 ## ER-Modell
 ![grafik](https://github.com/jankr02/itschulprojekt2/assets/122968334/20a303f2-a679-467d-bdcf-ec1e952ae11a)
 ## Relationenmodell
