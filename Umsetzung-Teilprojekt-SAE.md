@@ -22,8 +22,31 @@ Das Mapping der Objekte erfolgt durch **AutoMapper**.
 Die REST Api wurde mithilfe von **ASP.NET Core** sowie diverser Unterbibliotheken erstellt.  
 **SQLite** wird verwendet, um die beiden Datenbanken darzustellen.  
 Auf die Datenbanken wird mithilfe von **Entity Framework Core** sowie verschiedener Unterbibliotheken zugegriffen.
+
 ## Inbetriebnahme vor Ort:
-[Placeholder]
+
+### Systemübersicht
+Das Erfassungssystem basiert auf einer C#-Applikation mit einer REST API, die in ASP.NET implementiert ist. Die Datenhaltung erfolgt über SQLite mit Entity Framework Core, wobei das Datenbankmodell sowohl ein ER-Modell als auch ein Relationenmodell umfasst. Design Patterns, Interfaces und Dependency Injection werden im Systemdesign berücksichtigt.
+
+### Systemvoraussetzungen
+* C# Applikation
+* ASP.NET Core für REST API
+* SQLite Datenbank
+* Entity Framework Core
+* Netzwerkverbindung
+
+### Installation und Konfiguration
+* Applikations-Setup: Installieren Sie die C#-Applikation auf den 4 firmeneigenen Laptops.
+* Datenbank-Initiierung: Initialisieren Sie SQLite-Datenbanken lokal auf jedem Laptop.
+* Webcam-Integration: Schließen Sie Webcams an jeden Laptop an und stellen Sie sicher, dass sie von der Applikation erkannt werden.
+* API-Konfiguration: Konfigurieren Sie die REST API mit den entsprechenden Endpunkten für die Datenerfassung und -übermittlung.
+* Offline-Funktionalität: Stellen Sie sicher, dass die Applikation auch offline nutzbar ist und die Daten synchronisiert werden können, sobald eine Netzwerkverbindung besteht.
+* Benutzerrollen und Sicherheit: Definieren Sie Benutzerrollen und Authentifizierungsmechanismen, um sicherzustellen, dass nur autorisierte Personen Zugang zum System haben.
+### Betrieb vor Ort
+* Starten Sie die Applikation und führen Sie Tests mit der Datenerfassung durch.
+* Überprüfen Sie die Offline-Datenerfassung und Synchronisierung mit der Firmenzentrale.
+* Schulen Sie das Personal in der Handhabung der Applikation und des Datenschutzes.
+
 ## Technische Beschreibung der WebCam-Anbindung 
 ### CameraAPI-Klasse:
 
