@@ -31,4 +31,53 @@ Auf die Datenbanken wird mithilfe von **Entity Framework Core** sowie verschiede
 ## Anleitung für Datenabruf und Übermittlung 
 [Placeholder]
 ## Testszenarien 
-[Placeholder]
+
+### Grundlegende Daten erfassen:
+
+Szenario: Ein Kunde möchte eine Kundenkarte erstellen und gibt Nachname, Vorname, Anschrift und ein Bild ein.
+Testfall: Überprüfe, ob die eingegebenen Daten korrekt erfasst und in der Datenbank gespeichert werden.
+
+### Produktinteressen erfassen:
+
+Szenario: Ein Kunde gibt ein oder mehrere Produktgruppen an, für die besonderes Interesse besteht.
+Testfall: Stelle sicher, dass die ausgewählten Produktgruppen korrekt erfasst und mit der Kundenkarte verknüpft werden.
+
+### Firmenvertreterdaten erfassen:
+
+Szenario: Ein Firmenvertreter gibt zusätzlich Firmendaten ein.
+Testfall: Überprüfe, ob die Firmendaten korrekt erfasst und mit der Kundenkarte des Firmenvertreters verknüpft werden.
+
+### Offline-Funktionalität überprüfen:
+
+Szenario: Die Anwendung wird offline verwendet, und ein Kunde erstellt eine Kundenkarte.
+Testfall: Stelle sicher, dass die Daten lokal auf dem Laptop gespeichert werden und später an die Datenbank übermittelt werden, wenn die Netzwerkverbindung wiederhergestellt ist.
+
+### Datenübermittlung an die Firmenzentrale:
+
+Szenario: Der Benutzer fordert die Übermittlung der erfassten Daten an die Firmenzentrale über die REST-API an.
+Testfall: Überprüfe, ob die Daten erfolgreich an den Firmenserver übermittelt werden und eine Bestätigung erhalten.
+
+### Datenbankzugriff und -suche:
+
+Szenario: MitarbeiterInnen möchten auf die gespeicherten Daten zugreifen und nach bestimmten Kunden suchen.
+Testfall: Stelle sicher, dass die MitarbeiterInnen die Datenbank abfragen und Suchanfragen durchführen können.
+
+### Zugriffskontrolle und Sicherheit:
+
+Szenario: Ein nicht autorisierter Benutzer versucht, auf das System zuzugreifen.
+Testfall: Überprüfe, ob das System sicherstellt, dass nur autorisierte Benutzer auf die Anwendung zugreifen können.
+
+### Webcam-Integration testen:
+
+Szenario: Ein Benutzer verwendet die Webcam zur Erfassung eines Fotos.
+Testfall: Überprüfe, ob die Webcam ordnungsgemäß funktioniert und das aufgenommene Bild mit der Kundenkarte verknüpft wird.
+
+### Tests für Design Patterns, Interfaces und Dependency Injection:
+
+Szenario: Überprüfe die Verwendung von Design Patterns, Interfaces und Dependency Injection im Code.
+Testfall: Stelle sicher, dass die Design Patterns korrekt implementiert sind und die Abhängigkeiten ordnungsgemäß verwaltet werden.
+
+### Performance-Tests:
+
+Szenario: Teste die Reaktionszeit und die Stabilität der Anwendung unter Last.
+Testfall: Überprüfe, ob die Anwendung auch bei hoher Last reibungslos funktioniert und die Reaktionszeit akzeptabel bleibt.
