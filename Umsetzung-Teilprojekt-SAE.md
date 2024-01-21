@@ -25,11 +25,146 @@ Auf die Datenbanken wird mithilfe von **Entity Framework Core** sowie verschiede
 ## Inbetriebnahme vor Ort:
 [Placeholder]
 ## Technische Beschreibung der WebCam-Anbindung 
-[Placeholder]
+### CameraAPI-Klasse:
+
+Diese Klasse dient zur Verwaltung der Webcam und zur Erfassung von Bildern.
+Sie verwendet die AForge.NET-Bibliothek, um auf die Webcam zuzugreifen und Bilder zu erfassen.
+Im Konstruktor der Klasse werden die verfügbaren Videoeingabegeräte aufgelistet und das erste Gerät ausgewählt, um die VideoCaptureDevice zu initialisieren.
+Das **'video_NewFrame'**-Ereignis wird verwendet, um jedes neue Kamerabild zu erfassen und in einem Bitmap-Objekt zu speichern.
+Mit der Methode **'CaptureImage'** kann ein aktuelles Kamerabild als Byte-Array abgerufen werden.
+Die Methode **'StopCamera'** wird verwendet, um die Kameraaufnahme zu beenden und Ressourcen freizugeben, wenn sie nicht mehr benötigt wird.
+
+### ToByteArray-Methode:
+
+Diese Methode konvertiert eine vordefinierte Testbildressource in ein Byte-Array im JPEG-Format.
+Es wird angenommen, dass es sich um ein Beispielbild handelt, das anstelle eines Live-Kamerabildes verwendet werden kann.
+
+### SendData_Button_Click-Methode:
+
+Diese Methode wird aufgerufen, wenn der Benutzer Daten an die Anwendung senden möchte.
+Sie überprüft zuerst, ob alle erforderlichen Eingabefelder ausgefüllt sind, und zeigt eine Meldung an, wenn fehlende Informationen vorliegen.
+Dann werden die Kundendaten aus den Textfeldern in einem **'AddCompleteCustomerDto'**-Objekt gespeichert.
+Wenn ein aufgenommenes Bild vorhanden ist (im **'_capturedImageBytes'**), wird es in ein **'AddPictureDto'**-Objekt konvertiert und den Kundendaten hinzugefügt.
+
+### Image_Button_Click-Methode:
+
+Diese Methode wird aufgerufen, wenn der Benutzer ein Bild aufnehmen möchte.
+Sie verwendet die **'ToByteArray'**-Methode, um ein Bild in ein Byte-Array zu konvertieren (entweder aus der Testbildressource oder von der Webcam, je nachdem, welche Zeile auskommentiert ist).
+Wenn ein Bild erfasst wurde und das Byte-Array nicht null ist, wird es in ein BitmapImage konvertiert und in einem **'Image'**-Steuerelement angezeigt (personalImage).
+
 ## Anleitung für die Bedienung durch den Kunden 
-[Placeholder]
+
+### Schritt 1: Persönliche Daten eingeben
+
+1. Öffnen Sie das Anmeldeformular auf dem Bildschirm oder Tablet am Messestand.
+2. Geben Sie Ihre persönlichen Daten in die entsprechenden Felder ein:
+  * Vorname
+  * Nachname
+  * Straßenname
+  * Hausnummer
+  * Ort
+  * PLZ 
+
+### Schritt 2: Produktgruppe(n) auswählen
+
+1. Klicken Sie auf das Dropdown-Menü unter "Produktgruppe(n) auswählen".
+2. Wählen Sie eine oder mehrere Produktgruppen aus, die Sie interessieren.
+
+### Schritt 3: Unternehmenszugehörigkeit angeben (optional)
+
+1. Wenn Sie im Auftrag eines Unternehmens handeln, aktivieren Sie das Kontrollkästchen „Unternehmenszugehörig?“.
+2. Geben Sie dann die Daten Ihres Unternehmens ein:
+  * Firmenname
+  * Straße
+  * Hausnummer
+  * Ort
+  * PLZ
+
+### Schritt 4: Foto aufnehmen 
+
+1. Klicken Sie auf den "Bild"-Button, um ein Foto von sich aufzunehmen (falls diese Option verfügbar ist).
+
+### Schritt 5: Daten senden
+
+1. Überprüfen Sie alle eingegebenen Daten auf ihre Richtigkeit.
+2. Klicken Sie auf den "Senden"-Button, um Ihre Daten zu übermitteln.
+
+### Schritt 6: Bestätigung
+1. Warten Sie auf eine Bestätigungsnachricht, dass Ihre Daten erfolgreich erfasst wurden.
+
+### Hinweise für Kunden
+* Falls Sie Fehler bei der Eingabe Ihrer Daten bemerken, können Sie diese jederzeit korrigieren, bevor Sie auf "Senden" klicken.
+* Die Erfassung Ihrer Daten bei der Registrierung ermöglicht es uns, Ihnen personalisierte Gutscheine für Sonderangebote auf der Messe bereitzustellen. Ihre Informationen werden streng vertraulich behandelt und ausschließlich für die Zusendung relevanter Angebote genutzt.
+* Falls Sie Hilfe benötigen, wenden Sie sich bitte an das Personal am Messestand.
+
 ## Anleitung für Datenabruf und Übermittlung 
-[Placeholder]
+Diese Anleitung bezieht sich auf die Interaktion mit einer RESTful API, die für eine lokale Datenbank konfiguriert ist, um Kundeninformationen zu verwalten und Authentifizierungsprozesse zu handhaben.
+
+### Registrierung eines neuen Benutzers
+* **Endpoint**: /Auth/Register
+* **Methode**: POST
+* **Body**: JSON mit Username und Password
+* **Rückgabe**: Bei Erfolg eine Benutzer-ID
+
+### Login
+* **Endpoint**: /Auth/Login
+* **Methode**: POST
+* **Body**: JSON mit Username und Password
+* **Rückgabe**: Bei Erfolg ein JWT-Token, der für authentifizierte Anfragen verwendet wird
+
+### Abrufen aller Kunden
+* **Endpoint**: /api/Customer
+* **Methode**: GET
+* **Header**: Authorization mit dem Bearer-Token
+* **Rückgabe**: Eine Liste von GetCustomerDto-Objekten mit Kundendaten
+
+### Hinzufügen eines vollständigen Kunden
+* **Endpoint**: /api/Customer
+* **Request Body**: Ein AddCustomerDto Objekt mit Kundendaten
+* **Methode**: POST
+* **Body**: JSON mit Kundendaten (AddCompleteCustomerDto)
+* **Rückgabe**: GetCustomerDto-Objekt des hinzugefügten Kunden
+
+### Aktualisierung eines neuen Kunden
+* **Endpoint**: /api/Customer
+* **Methode**: PUT 
+* **Request Body**: Ein AddCustomerDto Objekt mit Kundendate
+* **Rückgabe**: Ein ServiceResponse Objekt mit der aktualisierten Kundenliste.
+
+### Abrufen der Details eines einzelnen Kunden anhand seiner ID
+* **Endpoint**: /api/Customer/{id}
+* **Methode**: GET 
+* **Rückgabe**: Ein ServiceResponse Objekt mit dem GetCustomerDto Objekt des angefragten Kunden
+
+### Löschen eines Kunden anhand seiner ID
+* **Endpoint**: /api/Customer/{id}
+* **Methode**: DELETE
+* **Rückgabe**: Ein ServiceResponse Objekt, das den Erfolg der Operation anzeigt
+
+### Hinzufügen von Produktgruppen zu einem Kunden 
+* **Endpoint**: /api/Customer/ProductGroup
+* **Methode**: POST 
+* **Request Body**: Eine Liste von AddCustomerProductGroupDto Objekten, die Kunden-IDs und Produktgruppen-IDs enthalten
+* **Rückgabe**: Ein ServiceResponse Objekt mit der aktualisierten Kundenliste einschließlich der neuen Produktgruppen
+
+### Hinzufügen oder Aktualisieren der Unternehmensinformationen für einen Kunden
+* **Endpoint**: /api/Customer/Business/{customerId}
+* **Methode**: POST 
+* **Rückgabe**: Ein ServiceResponse Objekt mit dem aktualisierten GetCustomerDto Objekt, das die neuen Unternehmensinformationen enthält
+
+** Hinzufügen oder Aktualisieren eines Bildes für einen Kunden
+* **Endpoint**: /api/Customer/Picture/{customerId}
+* **Methode**: POST 
+* **Rückgabe**: Ein ServiceResponse Objekt mit dem aktualisierten GetCustomerDto Objekt, das das neue Bild enthält
+
+### Schritt-für-Schritt-Anleitung
+
+1. Authentifizieren Sie sich, indem Sie Ihre Anmeldeinformationen an den Auth-Endpoint senden, um einen JWT-Token zu erhalten.
+2. Führen Sie Anfragen aus, indem Sie die entsprechenden HTTP-Methoden (GET, POST, PUT, DELETE) verwenden, die für den jeweiligen Endpunkt erforderlich sind.
+3. Setzen Sie den Authorization-Header, wenn erforderlich, mit dem erhaltenen JWT-Token, um Zugang zu geschützten Ressourcen zu erhalten.
+4. Senden Sie den Request Body im JSON-Format, wenn Sie neue Daten hinzufügen oder vorhandene Daten aktualisieren.
+5. Überprüfen Sie die Response von der API, die üblicherweise ein ServiceResponse Objekt enthält, um den Erfolg der Anfrage zu bestätigen und die angeforderten Daten zu erhalten.
+
 ## Testszenarien 
 
 ### Grundlegende Daten erfassen:
