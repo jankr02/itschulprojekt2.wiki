@@ -15,9 +15,11 @@ Darüber hinaus gibt es eine Tabelle, in der die User gespeichert sind, die Zugr
 ![grafik](https://github.com/jankr02/itschulprojekt2/assets/122968334/e5e30bd8-ceac-4879-a633-174eb931d635)
 ### UML-Diagramme
 **Backend**:
-![Backend drawio](https://github.com/jankr02/itschulprojekt2/assets/123003053/d78c9388-b821-4917-8409-a33b3f3ee4de)
+![Backend](https://github.com/jankr02/itschulprojekt2/assets/123003053/192bf68e-6582-4bb6-ad18-ac6c8b9dcec6)
+
 **UI**:
-![UI](https://github.com/jankr02/itschulprojekt2/assets/123003053/e3aa5e38-1fb9-4827-b32b-148ba23469e5)
+![UI](https://github.com/jankr02/itschulprojekt2/assets/123003053/4dd81101-628f-4b67-bfe7-237a29ff0569)
+
 ## Voraussetzungen: Bibliotheken und Komponenten 
 ### Frontend
 Die Aufnahmen der Kundenbilder werden mithilfe der Bibliothek **AForge** erstellt.  
