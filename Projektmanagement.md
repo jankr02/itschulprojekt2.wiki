@@ -92,9 +92,3 @@
 
 Bugfixing für Puffer-Zeitraum:
 - Separates Fenster zum Aufnehmen von Bild
-
-# Pull Requests 
-[Placeholder] 
-
-# Issues 
-[Placeholder]
