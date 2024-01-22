@@ -11,6 +11,7 @@ Darüber hinaus gibt es eine Tabelle, in der die User gespeichert sind, die Zugr
 ## Architektur 
 ![grafik](https://github.com/jankr02/itschulprojekt2/assets/122968334/4453e39a-16ad-4a4b-b4b9-33d40a68c06f)
 ## Use Case und UML-Diagramme 
+### Use Case Diagramm  
 ![grafik](https://github.com/jankr02/itschulprojekt2/assets/122968334/e5e30bd8-ceac-4879-a633-174eb931d635)
 ## Voraussetzungen: Bibliotheken und Komponenten 
 ### Frontend
