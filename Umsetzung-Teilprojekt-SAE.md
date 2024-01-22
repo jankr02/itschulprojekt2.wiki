@@ -83,6 +83,7 @@ Wenn ein Bild erfasst wurde und das Byte-Array nicht null ist, wird es in ein Bi
 
 ## Anleitung für die Bedienung durch den Kunden 
 
+### Datenerfassungs-Panel: 
 ### Schritt 1: Persönliche Daten eingeben
 
 1. Öffnen Sie das Anmeldeformular auf dem Bildschirm oder Tablet am Messestand.
@@ -126,14 +127,35 @@ Wenn ein Bild erfasst wurde und das Byte-Array nicht null ist, wird es in ein Bi
 * Die Erfassung Ihrer Daten bei der Registrierung ermöglicht es uns, Ihnen personalisierte Gutscheine für Sonderangebote auf der Messe bereitzustellen. Ihre Informationen werden streng vertraulich behandelt und ausschließlich für die Zusendung relevanter Angebote genutzt.
 * Falls Sie Hilfe benötigen, wenden Sie sich bitte an das Personal am Messestand.
 
+### Admin-Panel: 
+Das Admin Panel ist das zentrale Werkzeug zur Verwaltung der Daten, die während des Messeauftritts erfasst werden. Diese Anleitung zeigt den Mitarbeitern, wie sie das System effektiv nutzen können.
+
+**Starten des Admin Panels**
+1. Öffnen Sie das Admin Panel über das einloggen im Datenerfassungs-Fenster.
+2. Die Login-Daten werden Ihnen bereitgestellt. 
+
+**Kundenlisten anzeigen**
+1. Sobald das Panel geöffnet ist, werden automatisch die lokalen Kundendaten geladen.
+2. Die Kundenliste ist in zwei Tabs unterteilt: „Lokale Datenbank“ und „Remote Datenbank“.
+3. Überprüfen Sie die Verbindungen zu beiden Datenbanken. Bei Fehlern kontaktieren Sie den technischen Support.
+
+**Kundenfilterung**
+1. Nutzen Sie die Suchfelder, um die Kundenlisten nach bestimmten Kriterien zu filtern, wie z.B. Nachname, Vorname oder Firma.
+2. Wählen Sie aus der Dropdown-Liste „Produktgruppe“ eine oder mehrere Produktgruppen aus, um nur Kunden mit diesen Interessen anzuzeigen.
+
+**Kundeninformationen bearbeiten**
+1. Um einen Kunden zu bearbeiten, klicken Sie auf den Eintrag in der Tabelle und ändern Sie die Informationen direkt.
+
+**Synchronisierung mit der Remote-Datenbank**
+1. Um lokale Daten mit der Remote-Datenbank zu synchronisieren, stellen Sie sicher, dass eine Internetverbindung besteht.
+2. Klicken Sie auf „Daten remote speichern“. Dies überträgt die lokalen Daten zur Remote-Datenbank.
+3. Bestätigen Sie die erfolgreiche Übertragung durch die Meldung „Die Daten wurden erfolgreich in die Remote Datenbank gespeichert“.
+
+**Rückkehr zur Hauptanwendung**
+1. Wenn Sie zum Hauptbildschirm zurückkehren möchten, nutzen Sie den „Zurück“-Button.
+
 ## Anleitung für Datenabruf und Übermittlung 
 Diese Anleitung bezieht sich auf die Interaktion mit einer RESTful API, die für eine lokale Datenbank konfiguriert ist, um Kundeninformationen zu verwalten und Authentifizierungsprozesse zu handhaben.
-
-### Registrierung eines neuen Benutzers
-* **Endpoint**: /Auth/Register
-* **Methode**: POST
-* **Body**: JSON mit Username und Password
-* **Rückgabe**: Bei Erfolg eine Benutzer-ID
 
 ### Login
 * **Endpoint**: /Auth/Login
