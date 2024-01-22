@@ -13,6 +13,11 @@ Darüber hinaus gibt es eine Tabelle, in der die User gespeichert sind, die Zugr
 ## Use Case und UML-Diagramme 
 ### Use Case Diagramm  
 ![grafik](https://github.com/jankr02/itschulprojekt2/assets/122968334/e5e30bd8-ceac-4879-a633-174eb931d635)
+### UML-Diagramme
+Backend:
+![Backend drawio](https://github.com/jankr02/itschulprojekt2/assets/123003053/d78c9388-b821-4917-8409-a33b3f3ee4de)
+UI:
+![UI](https://github.com/jankr02/itschulprojekt2/assets/123003053/e3aa5e38-1fb9-4827-b32b-148ba23469e5)
 ## Voraussetzungen: Bibliotheken und Komponenten 
 ### Frontend
 Die Aufnahmen der Kundenbilder werden mithilfe der Bibliothek **AForge** erstellt.  
