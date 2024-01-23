@@ -216,40 +216,16 @@ Diese Anleitung bezieht sich auf die Interaktion mit einer RESTful API, die für
 
 ## Testszenarien 
 
-### Grundlegende Daten erfassen:
-
-Szenario: Ein Kunde möchte eine Kundenkarte erstellen und gibt Nachname, Vorname, Anschrift und ein Bild ein.
-Testfall: Überprüfe, ob die eingegebenen Daten korrekt erfasst und in der Datenbank gespeichert werden.
-
-### Produktinteressen erfassen:
-
-Szenario: Ein Kunde gibt ein oder mehrere Produktgruppen an, für die besonderes Interesse besteht.
-Testfall: Stelle sicher, dass die ausgewählten Produktgruppen korrekt erfasst und mit der Kundenkarte verknüpft werden.
-
-### Firmenvertreterdaten erfassen:
-
-Szenario: Ein Firmenvertreter gibt zusätzlich Firmendaten ein.
-Testfall: Überprüfe, ob die Firmendaten korrekt erfasst und mit der Kundenkarte des Firmenvertreters verknüpft werden.
-
-### Offline-Funktionalität überprüfen:
-
-Szenario: Die Anwendung wird offline verwendet, und ein Kunde erstellt eine Kundenkarte.
-Testfall: Stelle sicher, dass die Daten lokal auf dem Laptop gespeichert werden und später an die Datenbank übermittelt werden, wenn die Netzwerkverbindung wiederhergestellt ist.
-
-### Datenübermittlung an die Firmenzentrale:
-
-Szenario: Der Benutzer fordert die Übermittlung der erfassten Daten an die Firmenzentrale über die REST-API an.
-Testfall: Überprüfe, ob die Daten erfolgreich an den Firmenserver übermittelt werden und eine Bestätigung erhalten.
-
-### Datenbankzugriff und -suche:
-
-Szenario: MitarbeiterInnen möchten auf die gespeicherten Daten zugreifen und nach bestimmten Kunden suchen.
-Testfall: Stelle sicher, dass die MitarbeiterInnen die Datenbank abfragen und Suchanfragen durchführen können.
-
-### Zugriffskontrolle und Sicherheit:
-
-Szenario: Ein nicht autorisierter Benutzer versucht, auf das System zuzugreifen.
-Testfall: Überprüfe, ob das System sicherstellt, dass nur autorisierte Benutzer auf die Anwendung zugreifen können.
+| Test Nr. | Beschreibung | Erwartetes Ergebnis | Status |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| 1 | Grundlegende Daten erfassen: Ein Kunde möchte eine Kundenkarte erstellen und gibt Nachname, Vorname, Anschrift und ein Bild ein. | Die eingegebenen Daten werden korrekt erfasst und in der Datenbank gespeichert. | Bestanden |
+| 2 | Produktinteressen erfassen: Ein Kunde gibt ein oder mehrere Produktgruppen an, für die besonderes Interesse besteht. | Die ausgewählten Produktgruppen werden korrekt erfasst und mit der Kundenkarte verknüpft. | Bestanden |
+| 3 | Firmenvertreterdaten erfassen: Ein Firmenvertreter gibt zusätzlich Firmendaten ein. | Die Firmendaten werden korrekt erfasst und mit der Kundenkarte des Firmenvertreters verknüpft. | Bestanden |
+| 4 | Offline-Funktionalität überprüfen: Die Anwendung wird offline verwendet, und ein Kunde erstellt eine Kundenkarte. | Die Daten werden lokal auf dem Laptop gespeichert und später an die Datenbank übermittelt, wenn die Netzwerkverbindung wiederhergestellt ist. | Bestanden |
+| 5 | Datenübermittlung an die Firmenzentrale: Der Benutzer fordert die Übermittlung der erfassten Daten an die Firmenzentrale über die REST-API an. | Die Daten werden erfolgreich an den Firmenserver übermittelt und man erhält eine Bestätigung. | Bestanden |
+| 6 | Datenbankzugriff und -suche: MitarbeiterInnen möchten auf die gespeicherten Daten zugreifen und nach bestimmten Kunden suchen. | Die MitarbeiterInnen können die Datenbank abfragen und Suchanfragen durchführen. | Bestanden |
+| 7 | Zugriffskontrolle und Sicherheit: Ein nicht autorisierter Benutzer versucht, auf das System zuzugreifen. | Das System soll sicherstellen, dass nur autorisierte Benutzer auf die Anwendung zugreifen können. | Bestanden |
+| 7 | Zugriffskontrolle und Sicherheit: Ein nicht autorisierter Benutzer versucht, auf das System zuzugreifen. | Das System soll sicherstellen, dass nur autorisierte Benutzer auf die Anwendung zugreifen können. | Bestanden |
 
 ### Webcam-Integration testen:
 
