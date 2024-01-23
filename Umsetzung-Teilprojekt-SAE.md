@@ -37,6 +37,7 @@ Auf die Datenbanken wird mithilfe von **Entity Framework Core** sowie verschiede
 Das Erfassungssystem basiert auf einer C#-Applikation mit einer REST API, die in ASP.NET implementiert ist. Die Datenhaltung erfolgt über SQLite mit Entity Framework Core, wobei das Datenbankmodell sowohl ein ER-Modell als auch ein Relationenmodell umfasst. Design Patterns, Interfaces und Dependency Injection werden im Systemdesign berücksichtigt.
 
 ### Systemvoraussetzungen
+* Windows Betriebssystem (Windows 7 oder höher)
 * C# Applikation
 * ASP.NET Core für REST API
 * SQLite Datenbank
@@ -64,11 +65,6 @@ Im Konstruktor der Klasse werden die verfügbaren Videoeingabegeräte aufgeliste
 Das **'video_NewFrame'**-Ereignis wird verwendet, um jedes neue Kamerabild zu erfassen und in einem Bitmap-Objekt zu speichern.
 Mit der Methode **'CaptureImage'** kann ein aktuelles Kamerabild als Byte-Array abgerufen werden.
 Die Methode **'StopCamera'** wird verwendet, um die Kameraaufnahme zu beenden und Ressourcen freizugeben, wenn sie nicht mehr benötigt wird.
-
-### ToByteArray-Methode:
-
-Diese Methode konvertiert eine vordefinierte Testbildressource in ein Byte-Array im JPEG-Format.
-Es wird angenommen, dass es sich um ein Beispielbild handelt, das anstelle eines Live-Kamerabildes verwendet werden kann.
 
 ### SendData_Button_Click-Methode:
 
