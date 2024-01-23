@@ -225,19 +225,5 @@ Diese Anleitung bezieht sich auf die Interaktion mit einer RESTful API, die für
 | 5 | Datenübermittlung an die Firmenzentrale: Der Benutzer fordert die Übermittlung der erfassten Daten an die Firmenzentrale über die REST-API an. | Die Daten werden erfolgreich an den Firmenserver übermittelt und man erhält eine Bestätigung. | Bestanden |
 | 6 | Datenbankzugriff und -suche: MitarbeiterInnen möchten auf die gespeicherten Daten zugreifen und nach bestimmten Kunden suchen. | Die MitarbeiterInnen können die Datenbank abfragen und Suchanfragen durchführen. | Bestanden |
 | 7 | Zugriffskontrolle und Sicherheit: Ein nicht autorisierter Benutzer versucht, auf das System zuzugreifen. | Das System soll sicherstellen, dass nur autorisierte Benutzer auf die Anwendung zugreifen können. | Bestanden |
-| 7 | Zugriffskontrolle und Sicherheit: Ein nicht autorisierter Benutzer versucht, auf das System zuzugreifen. | Das System soll sicherstellen, dass nur autorisierte Benutzer auf die Anwendung zugreifen können. | Bestanden |
-
-### Webcam-Integration testen:
-
-Szenario: Ein Benutzer verwendet die Webcam zur Erfassung eines Fotos.
-Testfall: Überprüfe, ob die Webcam ordnungsgemäß funktioniert und das aufgenommene Bild mit der Kundenkarte verknüpft wird.
-
-### Tests für Design Patterns, Interfaces und Dependency Injection:
-
-Szenario: Überprüfe die Verwendung von Design Patterns, Interfaces und Dependency Injection im Code.
-Testfall: Stelle sicher, dass die Design Patterns korrekt implementiert sind und die Abhängigkeiten ordnungsgemäß verwaltet werden.
-
-### Performance-Tests:
-
-Szenario: Teste die Reaktionszeit und die Stabilität der Anwendung unter Last.
-Testfall: Überprüfe, ob die Anwendung auch bei hoher Last reibungslos funktioniert und die Reaktionszeit akzeptabel bleibt.
+| 8 | Webcam-Integration testen: Ein Benutzer verwendet die Webcam zur Erfassung eines Fotos. | Die Webcam soll ordnungsgemäß funktionieren und das aufgenommene Bild mit der Kundenkarte verknüpft werden. | Bestanden |
+| 9 | Tests für Design Patterns, Interfaces und Dependency Injection: Überprüfe die Verwendung von Design Patterns, Interfaces und Dependency Injection im Code. | Design Patterns sind korrekt implementiert und die Abhängigkeiten werden ordnungsgemäß verwaltet. | Bestanden |
