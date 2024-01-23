@@ -157,54 +157,27 @@ Diese Anleitung bezieht sich auf die Interaktion mit einer RESTful API, die für
 
 ### Login
 * **Endpoint**: /Auth/Login
-* **Methode**: POST
-* **Body**: JSON mit Username und Password
-* **Rückgabe**: Bei Erfolg ein JWT-Token, der für authentifizierte Anfragen verwendet wird
+* **Method**: POST
+* **Request-Body**: JSON mit Username und Password
+* **Response-Body**: JSON mit data (bei Erfolg ein JWT-Token als string, ansonsten leerer string), success (bei Erfolg true, ansonsten false), message (bei Erfolg leerer string, ansonsten Fehler)
 
 ### Abrufen aller Kunden
 * **Endpoint**: /api/Customer
-* **Methode**: GET
-* **Header**: Authorization mit dem Bearer-Token
-* **Rückgabe**: Eine Liste von GetCustomerDto-Objekten mit Kundendaten
+* **Method**: GET
+* **Request-Body**: Authorization mit dem Bearer-Token
+* **Response-Body**: JSON mit data (Liste von GetCustomerDto's), success (bei Erfolg true, ansonsten false), message (bei Erfolg leerer string, ansonsten Fehler)
 
 ### Hinzufügen eines vollständigen Kunden
 * **Endpoint**: /api/Customer
-* **Request Body**: Ein AddCustomerDto Objekt mit Kundendaten
-* **Methode**: POST
-* **Body**: JSON mit Kundendaten (AddCompleteCustomerDto)
-* **Rückgabe**: GetCustomerDto-Objekt des hinzugefügten Kunden
+* **Method**: POST
+* **Request-Body**: Ein AddCustomerDto Objekt mit Kundendaten
+* **Response-Body**: JSON mit data (Liste von GetCustomerDto's), success (bei Erfolg true, ansonsten false), message (bei Erfolg leerer string, ansonsten Fehler)
 
-### Aktualisierung eines neuen Kunden
-* **Endpoint**: /api/Customer
-* **Methode**: PUT 
-* **Request Body**: Ein AddCustomerDto Objekt mit Kundendate
-* **Rückgabe**: Ein ServiceResponse Objekt mit der aktualisierten Kundenliste.
-
-### Abrufen der Details eines einzelnen Kunden anhand seiner ID
-* **Endpoint**: /api/Customer/{id}
-* **Methode**: GET 
-* **Rückgabe**: Ein ServiceResponse Objekt mit dem GetCustomerDto Objekt des angefragten Kunden
-
-### Löschen eines Kunden anhand seiner ID
-* **Endpoint**: /api/Customer/{id}
-* **Methode**: DELETE
-* **Rückgabe**: Ein ServiceResponse Objekt, das den Erfolg der Operation anzeigt
-
-### Hinzufügen von Produktgruppen zu einem Kunden 
-* **Endpoint**: /api/Customer/ProductGroup
-* **Methode**: POST 
-* **Request Body**: Eine Liste von AddCustomerProductGroupDto Objekten, die Kunden-IDs und Produktgruppen-IDs enthalten
-* **Rückgabe**: Ein ServiceResponse Objekt mit der aktualisierten Kundenliste einschließlich der neuen Produktgruppen
-
-### Hinzufügen oder Aktualisieren der Unternehmensinformationen für einen Kunden
-* **Endpoint**: /api/Customer/Business/{customerId}
-* **Methode**: POST 
-* **Rückgabe**: Ein ServiceResponse Objekt mit dem aktualisierten GetCustomerDto Objekt, das die neuen Unternehmensinformationen enthält
-
-** Hinzufügen oder Aktualisieren eines Bildes für einen Kunden
-* **Endpoint**: /api/Customer/Picture/{customerId}
-* **Methode**: POST 
-* **Rückgabe**: Ein ServiceResponse Objekt mit dem aktualisierten GetCustomerDto Objekt, das das neue Bild enthält
+### Test
+* **Endpoint**: /Test
+* **Methode**: GET
+* **Request-Body**: -
+* **Response-Body**: Bei Erfolg true, ansonsten false
 
 ### Schritt-für-Schritt-Anleitung
 
