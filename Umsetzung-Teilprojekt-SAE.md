@@ -217,7 +217,7 @@ Diese Anleitung bezieht sich auf die Interaktion mit einer RESTful API, die für
 ## Testszenarien 
 
 | Test Nr. | Beschreibung | Erwartetes Ergebnis | Status |
-| ----------- | ----------- | ----------- | ----------- | ----------- |
+| ----------- | ----------- | ----------- | ----------- |
 | 1 | Grundlegende Daten erfassen: Ein Kunde möchte eine Kundenkarte erstellen und gibt Nachname, Vorname, Anschrift und ein Bild ein. | Die eingegebenen Daten werden korrekt erfasst und in der Datenbank gespeichert. | Bestanden |
 | 2 | Produktinteressen erfassen: Ein Kunde gibt ein oder mehrere Produktgruppen an, für die besonderes Interesse besteht. | Die ausgewählten Produktgruppen werden korrekt erfasst und mit der Kundenkarte verknüpft. | Bestanden |
 | 3 | Firmenvertreterdaten erfassen: Ein Firmenvertreter gibt zusätzlich Firmendaten ein. | Die Firmendaten werden korrekt erfasst und mit der Kundenkarte des Firmenvertreters verknüpft. | Bestanden |
