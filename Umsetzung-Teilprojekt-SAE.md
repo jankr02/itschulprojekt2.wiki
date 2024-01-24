@@ -135,7 +135,7 @@ Das Admin Panel ist das zentrale Werkzeug zur Verwaltung der Daten, die während
    Passwort: Admin123  
 
 **Kundenlisten anzeigen**
-1. Sobald das Panel geöffnet ist, werden automatisch die lokalen Kundendaten geladen.
+1. Sobald das Panel geöffnet ist, werden automatisch die lokalen und (bei bestehender Internetverbindung) die remote Kundendaten geladen.
 2. Die Kundenliste ist in zwei Tabs unterteilt: „Lokale Datenbank“ und „Remote Datenbank“.
 3. Überprüfen Sie die Verbindungen zu beiden Datenbanken. Bei Fehlern kontaktieren Sie den technischen Support.
 
