@@ -129,8 +129,10 @@ Wenn ein Bild erfasst wurde und das Byte-Array nicht null ist, wird es in ein Bi
 Das Admin Panel ist das zentrale Werkzeug zur Verwaltung der Daten, die während des Messeauftritts erfasst werden. Diese Anleitung zeigt den Mitarbeitern, wie sie das System effektiv nutzen können.
 
 **Starten des Admin Panels**
-1. Öffnen Sie das Admin Panel über das einloggen im Datenerfassungs-Fenster.
-2. Die Login-Daten werden Ihnen bereitgestellt. 
+1. Öffnen Sie das Admin Panel über das Einloggen im Datenerfassungs-Fenster.
+2. Login-Daten:  
+* User: Admin
+* Passwort: Admin123
 
 **Kundenlisten anzeigen**
 1. Sobald das Panel geöffnet ist, werden automatisch die lokalen Kundendaten geladen.
