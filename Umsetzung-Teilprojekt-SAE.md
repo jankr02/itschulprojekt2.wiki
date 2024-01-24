@@ -130,7 +130,7 @@ Das Admin Panel ist das zentrale Werkzeug zur Verwaltung der Daten, die während
 
 **Starten des Admin Panels**
 1. Öffnen Sie das Admin Panel über das Einloggen im Datenerfassungs-Fenster.
-2. Login-Daten:  
+2. Login-Daten:
 * User: Admin
 * Passwort: Admin123
 
