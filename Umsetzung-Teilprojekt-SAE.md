@@ -143,9 +143,6 @@ Das Admin Panel ist das zentrale Werkzeug zur Verwaltung der Daten, die während
 1. Nutzen Sie die Suchfelder, um die Kundenlisten nach bestimmten Kriterien zu filtern, wie z.B. Nachname, Vorname oder Firma.
 2. Wählen Sie aus der Dropdown-Liste „Produktgruppe“ eine oder mehrere Produktgruppen aus, um nur Kunden mit diesen Interessen anzuzeigen.
 
-**Kundeninformationen bearbeiten**
-1. Um einen Kunden zu bearbeiten, klicken Sie auf den Eintrag in der Tabelle und ändern Sie die Informationen direkt.
-
 **Synchronisierung mit der Remote-Datenbank**
 1. Um lokale Daten mit der Remote-Datenbank zu synchronisieren, stellen Sie sicher, dass eine Internetverbindung besteht.
 2. Klicken Sie auf „Daten remote speichern“. Dies überträgt die lokalen Daten zur Remote-Datenbank.
